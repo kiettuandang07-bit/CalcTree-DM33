@@ -2,6 +2,12 @@ import importlib
 import json
 import pkgutil
 import streamlit as st
+from pathlib import Path
+import sys
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 import core
 
 st.set_page_config(page_title="CalcTree — Đề tài 33", page_icon="🌳", layout="wide")
