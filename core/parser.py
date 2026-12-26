@@ -171,3 +171,20 @@ class Parser:
 def parse_expr(text: str) -> Expr:
     tokens = tokenize(text)
     return Parser(tokens, len(text)).parse()
+
+def ast_to_postfix(expr: Expr) -> list[str]:
+    if hasattr(expr, "value"):
+        return [str(expr.value)]
+    if hasattr(expr, "name"):
+        return [str(expr.name)]
+    if hasattr(expr, "left") and hasattr(expr, "right"):
+        return ast_to_postfix(expr.left) + ast_to_postfix(expr.right) + [str(expr.op)]
+    if hasattr(expr, "arg"):
+        return ast_to_postfix(expr.arg) + [f"u{expr.op}" if expr.op == "-" else str(expr.op)]
+    if hasattr(expr, "args"):
+        out: list[str] = []
+        for a in expr.args:
+            out.extend(ast_to_postfix(a))
+        out.append(str(getattr(expr, "func", "call")))
+        return out
+    return [str(expr)]

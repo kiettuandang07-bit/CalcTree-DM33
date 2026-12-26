@@ -150,3 +150,14 @@ def diff_expr(expr: Expr, var: str = "x") -> Expr:
             return Binary("/", du, expr.arg)
         raise ValueError(f"Unsupported derivative for function: {expr.func}")
     raise TypeError(f"Unsupported Expr node: {type(expr)}")
+
+def iter_children(node):
+    if node is None:
+        return []
+    if hasattr(node, "left") and hasattr(node, "right"):
+        return [node.left, node.right]
+    if hasattr(node, "arg"):
+        return [node.arg]
+    if hasattr(node, "args"):
+        return list(node.args)
+    return []
