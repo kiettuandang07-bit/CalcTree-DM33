@@ -279,31 +279,5 @@ if run_btn:
                 mime="application/json",
             )
     except (ParseError, ValueError, ZeroDivisionError, KeyError, TypeError, RuntimeError) as exc:
-        st.error(f"Lỗi: {exc}")st.markdown(
-    """
-    <style>
-    section[data-testid="stSidebar"] div.stButton > button,
-    section[data-testid="stSidebar"] button[kind="secondary"],
-    section[data-testid="stSidebar"] [data-testid="stBaseButton-secondary"] {
-        background: #1E293B !important;
-        background-color: #1E293B !important;
-        color: #F8FAFC !important;
-        border: 1px solid #64748B !important;
-        opacity: 1 !important;
-    }
-    section[data-testid="stSidebar"] div.stButton > button *,
-    section[data-testid="stSidebar"] button[kind="secondary"] *,
-    section[data-testid="stSidebar"] [data-testid="stBaseButton-secondary"] * {
-        color: #F8FAFC !important;
-        -webkit-text-fill-color: #F8FAFC !important;
-        opacity: 1 !important;
-    }
-    section[data-testid="stSidebar"] div.stButton > button:hover {
-        background: #0F766E !important;
-        background-color: #0F766E !important;
-        border-color: #2DD4BF !important;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
+    
 )
