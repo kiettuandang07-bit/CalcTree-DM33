@@ -278,6 +278,4 @@ if run_btn:
                 file_name="calctree_report.json",
                 mime="application/json",
             )
-except (ParseError, ValueError, ZeroDivisionError, KeyError, TypeError, RuntimeError) as exc:
-        st.error(f"Lỗi: {exc}")
-        raise
+
