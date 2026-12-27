@@ -279,5 +279,3 @@ if run_btn:
                 mime="application/json",
             )
     except (ParseError, ValueError, ZeroDivisionError, KeyError, TypeError, RuntimeError) as exc:
-    
-)
