@@ -1,0 +1,49 @@
+{
+  "seed": 20261226,
+  "n_samples": 500,
+  "parse_ok": 500,
+  "eval_ok": 477,
+  "postfix_ok": 334,
+  "fd_valid": 431,
+  "diff_vs_fd_ok": 430,
+  "max_fd_rel_err": 0.013104941176470588,
+  "parse_eval_median_ms": 0.0213,
+  "r8": [
+    {
+      "expr": "(x^2 + 1)*sin(x)",
+      "k": 1,
+      "nodes": 23,
+      "dt_ms": 0.0189
+    },
+    {
+      "expr": "(x^2 + 1)*sin(x)",
+      "k": 2,
+      "nodes": 77,
+      "dt_ms": 0.0451
+    },
+    {
+      "expr": "(x^2 + 1)*sin(x)",
+      "k": 3,
+      "nodes": 299,
+      "dt_ms": 0.1455
+    },
+    {
+      "expr": "((x + 1)^3)/(x^2 + 2)",
+      "k": 1,
+      "nodes": 41,
+      "dt_ms": 0.0208
+    },
+    {
+      "expr": "((x + 1)^3)/(x^2 + 2)",
+      "k": 2,
+      "nodes": 193,
+      "dt_ms": 0.0662
+    },
+    {
+      "expr": "((x + 1)^3)/(x^2 + 2)",
+      "k": 3,
+      "nodes": 1165,
+      "dt_ms": 0.27
+    }
+  ]
+}
