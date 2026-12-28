@@ -185,7 +185,7 @@ with st.sidebar:
     x_val = st.number_input("Giá trị x", value=1.50, step=0.10, format="%.2f")
     order = st.selectbox("Kiểu duyệt", ["preorder", "inorder", "postorder"], index=0)
     deriv_order = st.number_input("Đạo hàm cấp k", min_value=0, max_value=5, value=2, step=1)
-    simplify_on = st.toggle("Rút gọn biểu thức", value=True)
+    simplify_on = st.toggle("Rút gọn biểu thức", value=False)
     st.divider()
     st.caption("Biểu thức mẫu")
     presets = [
@@ -207,7 +207,8 @@ with left:
     run_btn = st.button("Phân tích & Tính toán", type="primary", width="stretch")
 with right:
     st.markdown("#### Quy tắc tham chiếu")
-    st.latex(r"(u \cdot v)' = u'v + uv',\quad (f(g(x)))' = f'(g(x))\cdot g'(x)")
+    st.latex(r"(u \cdot v)' = u'v + uv'")
+    st.latex(r"(f(g(x)))' = f'(g(x)) \cdot g'(x)")
 
 if run_btn:
     try:
